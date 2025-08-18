@@ -12,7 +12,7 @@
       content="width=device-width, initial-scale=1.0, user-scalable=no, minimum-scale=1.0, maximum-scale=1.0" />
     <meta name="robots" content="noindex, nofollow" />
 
-    <title>Recupere a sua conta | MeuImovel - Sistema de Gestão Empresarial</title>
+    <title>Recupere a sua conta | Bicho Chic - Sistema de Gestão Empresarial</title>
 
     <meta name="description" content="" />
 
@@ -125,7 +125,7 @@
                     </svg>
                   </span>
                 </span>
-                <span class="app-brand-text demo text-heading fw-semibold">MeuImovel</span>
+                <span class="app-brand-text demo text-heading fw-semibold">Bicho Chic</span>
               </a>
             </div>
             <!-- /Logo -->
