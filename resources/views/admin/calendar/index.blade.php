@@ -202,6 +202,12 @@ document.addEventListener('DOMContentLoaded', function () {
             center: 'title',
             right: 'resourceTimeGridDay,resourceTimeGridWeek,dayGridMonth'
         },
+            buttonText: {
+            today: 'Hoje',
+            month: 'Mês',
+            week: 'Semana',
+            day: 'Dia'
+        },
         events: function(fetchInfo, successCallback, failureCallback) {
             const start = fetchInfo.start.toISOString();
             const end = fetchInfo.end.toISOString();
